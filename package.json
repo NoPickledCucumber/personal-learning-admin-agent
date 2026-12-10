@@ -1,0 +1,31 @@
+{
+  "name": "personal-notebook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node server/dev.ts",
+    "build": "vite build",
+    "start": "node server/index.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fastify/static": "11.0.0",
+    "@tiptap/extension-text-style": "3.35.2",
+    "@tiptap/pm": "3.35.2",
+    "@tiptap/react": "3.35.2",
+    "@tiptap/starter-kit": "3.35.2",
+    "fastify": "5.12.8",
+    "html2canvas": "1.4.1",
+    "lucide-react": "0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "turndown": "7.2.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}
